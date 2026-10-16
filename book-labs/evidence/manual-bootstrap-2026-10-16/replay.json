@@ -1,0 +1,308 @@
+{
+  "id": "infra-01-manual-bootstrap-2026-10-16",
+  "status": "pass",
+  "book": "CKA",
+  "chapter": 1,
+  "lab": "infrastructure/01-kubeadm-bootstrap",
+  "url": "https://killercoda.com/saiyampathak/course/book-labs/01-kubeadm-bootstrap",
+  "checked_at": "2026-10-16T07:30:03.229473+00:00",
+  "published_commit": "bb7b8ba28a71c8c16380b13d3f6b517f86cfcf24",
+  "recipe": {
+    "path": "katacoda-scenarios/book-labs/infrastructure/01-kubeadm-bootstrap/step1.md",
+    "sha256": "0ac3011c4c2864a7fd098b3a54377b87b7aab4b42ff1bb045c33058d4aa0c8a0",
+    "bash_blocks": 18,
+    "maximum_command_columns": 78,
+    "blocks": [
+      {
+        "number": 1,
+        "sha256": "b1216707874187318fc72cf49a36bd6b1e47b6d6514bf4bdab326f038a842486",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 2,
+        "sha256": "93bc844d4995d5361db692fc799ecb31903ec623161f2ff6ae807eae48dda4b2",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 3,
+        "sha256": "de2f8d777f9ddab453b7f883194c3858fd89a543c01a74bbaec4b4a517d56cbe",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 4,
+        "sha256": "4fd0c7f8223fe4112dacf6eaf5da52d555748ab1b178159df6c4c268a8433496",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 5,
+        "sha256": "18d685bc86155eb5182f58c1447bdfd82a6f7a9cce493bcb589ca768a2614b35",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 6,
+        "sha256": "a2d17ba413446316b578b3d4c3f668f36e848e0feaed0667623ebfe61b2872e7",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 7,
+        "sha256": "7982a46007fa58291ca82b095af992723544afceba5a1be96dd58a58a15eb531",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 8,
+        "sha256": "613a110bc3b8a029df3ef7dcab2aa8550f19fc09458e05ef0a187fb661e9255b",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 9,
+        "sha256": "f6d53e6c254565a650119ca0a7cea2b180db2df0c015263435e714c2878f0b73",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 10,
+        "sha256": "d25e650e3e4a0bdc0a46cf5a0585736c103287d84c7d0ae2f7e5411c3e9f562e",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 11,
+        "sha256": "2eae1fd82300022796a8522b916a3ce71ad6c4baf3fb0b0bfeec772e1776015e",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 12,
+        "sha256": "a4b9897f83e176879a452f17231f12ac8ccb641d55b46b4fd8701a106267689e",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 13,
+        "sha256": "2eb4f9501d35a73e6fd62263c7087ced0706149ac802b65c867c18cfcb77fdea",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 14,
+        "sha256": "cc6edc2dfc67f58d8d5a21f3a1f03dd92167121c68c944cb875fcb6013f53dcd",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 15,
+        "sha256": "56f7e35152c163d4d47651e99a37e8beb17c048a0c1a78c3f48f53bd88f0e68c",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 16,
+        "sha256": "e6f6ab284bf45ae40d5940b7fc3abc885c595107b3d7d00dc4db40e2e6c12e1e",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 17,
+        "sha256": "462de26f8cbf52eda55120fb82b3c5aa17e33392606922888c79064a29c662f6",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      },
+      {
+        "number": 18,
+        "sha256": "17dd781c6c37af303a0c55c5eb9ee84841fb2b503996c88d6927ba12b6950e51",
+        "hash_basis": "UTF-8 fenced content, excluding fence delimiters and final newline",
+        "executed_manually_in_order": true,
+        "result": "pass"
+      }
+    ]
+  },
+  "execution": {
+    "method": "Each of the 18 recipe blocks was pasted separately through the Chrome extension into the fresh hosted controlplane terminal. Progress and outputs were observed before continuing.",
+    "all_in_one_solution_used": false,
+    "setup_ready": true,
+    "initial_verifier_exit": 1,
+    "final_verifier_exit": 0,
+    "actual_browser_check_completed": true,
+    "completion_controls": [
+      "BACK",
+      "ASK / HELP",
+      "SCENARIOS"
+    ],
+    "browser_tab": "323934283",
+    "initial_runtime_host": "e0ba4afa6473ef41-1-40200.spca.r.killercoda.com",
+    "test_vm_exited": true,
+    "learner_invoked_solution_or_build_helpers": false,
+    "platform_background_setup_performed_reset": true,
+    "delivery_only_vm_exited": true
+  },
+  "observed": {
+    "kubernetes": "v1.35.9",
+    "package_version": "1.35.9-1.1",
+    "nodes": {
+      "controlplane": {
+        "ip": "172.30.1.2",
+        "ready": true
+      },
+      "node01": {
+        "ip": "172.30.2.2",
+        "ready": true
+      }
+    },
+    "containerd": "2.2.1",
+    "helm_version": "v4.1.1",
+    "helm_short": "v4.1.1+g5caf004",
+    "helm_version_evidence": "15-helm-version-delimited.png",
+    "helm_existing_branch_executed": true,
+    "helm_3_19_0_download_fallback_executed": false,
+    "cilium_chart": "1.20.2",
+    "tunnel_port": 4789,
+    "mtu": 1400,
+    "dns_from_both_nodes": true,
+    "dns_result_kubernetes_service": "10.96.0.1",
+    "controlplane_taint_retained": true
+  },
+  "source_proof": {
+    "verifier": "verify1.sh",
+    "observed_verifier_sha256": "7b897053cc6feae0dbf328e0eb93c0f9656a6e0fc1c29a6bddd260e246c67171",
+    "observed_asset_aggregate": "b7b25853a2fcda8ef8764d98563687fa85fb5d419001b016197846f9e489e2f9",
+    "aggregate_method": "In /opt/book-labs/infra-01-kubeadm-bootstrap: sha256sum * | sha256sum, using lexical glob order",
+    "asset_file_count": 8,
+    "current_asset_sha256": {
+      "build-cluster.sh": "267948c480a4ae9d30b98008631cc1172925438f7b31ea76b687184d548c4201",
+      "controlplane.py": "066df1072801a3698a149b6fad24427d4ddcb136ac3d8be7057f084288f8af6f",
+      "infra.sh": "7cc7738192c75399d48ac84fbcd6b5be1de80e021f9b00234185a1d5e6c64b07",
+      "node-packages.sh": "5c28b293ce0a82ce9b1068ddd812ea1d932916c81e57a3e5501f97a6562572dd",
+      "setup.sh": "946d466c776d60bc26634b1e77aff74608430d689c73e8ed4ce145106ef1081f",
+      "solution.sh": "1ee4dbda63203f18076dc96ed55884cace321a5fb364f9172ff56d95461f06df",
+      "solution1.sh": "0386dafe05016d7477e6797bb26dbadc7ccff76d887e0bcf909550eadba5577b",
+      "verify1.sh": "7b897053cc6feae0dbf328e0eb93c0f9656a6e0fc1c29a6bddd260e246c67171"
+    },
+    "observed_aggregate_matches_current_all_asset_bytes": true,
+    "runtime_asset_changes": false,
+    "proof_screenshot": "13-runtime-source-fingerprint.png"
+  },
+  "published_delivery": {
+    "git_sync_observed": "2026-10-16 07:26:13 UTC",
+    "git_commit_observed": "bb7b8ba",
+    "fresh_page_check": "pass",
+    "fresh_runtime_host": "afc047bff69b6ca7-1-40200.spca.r.killercoda.com",
+    "delivered_command_blocks": 18,
+    "all_delivered_blocks_equal_tested_source": true,
+    "normalisation": "One final newline added by the HTML pre block is removed; all remaining bytes equal the tested fenced content.",
+    "block_sha256": [
+      "b1216707874187318fc72cf49a36bd6b1e47b6d6514bf4bdab326f038a842486",
+      "93bc844d4995d5361db692fc799ecb31903ec623161f2ff6ae807eae48dda4b2",
+      "de2f8d777f9ddab453b7f883194c3858fd89a543c01a74bbaec4b4a517d56cbe",
+      "4fd0c7f8223fe4112dacf6eaf5da52d555748ab1b178159df6c4c268a8433496",
+      "18d685bc86155eb5182f58c1447bdfd82a6f7a9cce493bcb589ca768a2614b35",
+      "a2d17ba413446316b578b3d4c3f668f36e848e0feaed0667623ebfe61b2872e7",
+      "7982a46007fa58291ca82b095af992723544afceba5a1be96dd58a58a15eb531",
+      "613a110bc3b8a029df3ef7dcab2aa8550f19fc09458e05ef0a187fb661e9255b",
+      "f6d53e6c254565a650119ca0a7cea2b180db2df0c015263435e714c2878f0b73",
+      "d25e650e3e4a0bdc0a46cf5a0585736c103287d84c7d0ae2f7e5411c3e9f562e",
+      "2eae1fd82300022796a8522b916a3ce71ad6c4baf3fb0b0bfeec772e1776015e",
+      "a4b9897f83e176879a452f17231f12ac8ccb641d55b46b4fd8701a106267689e",
+      "2eb4f9501d35a73e6fd62263c7087ced0706149ac802b65c867c18cfcb77fdea",
+      "cc6edc2dfc67f58d8d5a21f3a1f03dd92167121c68c944cb875fcb6013f53dcd",
+      "56f7e35152c163d4d47651e99a37e8beb17c048a0c1a78c3f48f53bd88f0e68c",
+      "e6f6ab284bf45ae40d5940b7fc3abc885c595107b3d7d00dc4db40e2e6c12e1e",
+      "462de26f8cbf52eda55120fb82b3c5aa17e33392606922888c79064a29c662f6",
+      "17dd781c6c37af303a0c55c5eb9ee84841fb2b503996c88d6927ba12b6950e51"
+    ],
+    "source_observation": "Visible DOM pre elements in a fresh public Killercoda session after Git sync",
+    "proof_screenshot": "16-published-instructions.png",
+    "proof_dom": "16-published-instructions.txt",
+    "delivered_code": "16-delivered-code-blocks.json"
+  },
+  "privacy": {
+    "credentials_in_published_evidence": false,
+    "screenshots_contain_only_public_commands_and_nonsecret_results": true,
+    "kubeconfig_or_private_key_content_printed_or_exported": false,
+    "init_output_with_generated_join_token_in_published_evidence": false
+  },
+  "scope": [
+    "One real hosted manual replay of the exact 18 command blocks; no hidden all-in-one bootstrap replay.",
+    "Initial and final verifier outcomes and actual Killercoda CHECK completion were observed.",
+    "The separate three-VM native route and optional Helm download branch were not executed by this test.",
+    "Existing 33-lab/85-check evidence is retained as historical evidence; it is not relabelled as this command-by-command replay."
+  ],
+  "evidence": [
+    {
+      "file": "01-ready-initial-fail.png",
+      "sha256": "9c913a12be142d41f99bb7e4f505133af51f319bf9c792c1fea9d24330475d23"
+    },
+    {
+      "file": "02-repository-single-line.png",
+      "sha256": "4e9a4e733bf35358c559bb65f30f97b8f03f8cc56812d66fffd74201cd561e7e"
+    },
+    {
+      "file": "09-both-nodes-ready.png",
+      "sha256": "828dae120a88b7fa0b27e3338990af2b7868b2d479bb9396be503eadc3a67650"
+    },
+    {
+      "file": "10-dns-both-hosts-taint.png",
+      "sha256": "f0c13c0ffad05e4a530bfc5f7bc5cfb10101b997b87fd694b97c114ee74b0007"
+    },
+    {
+      "file": "12-browser-check-completed.png",
+      "sha256": "646591b38effd06e88cb8791d6caf1975fd551fac49a830ef4966a371f539400"
+    },
+    {
+      "file": "13-runtime-source-fingerprint.png",
+      "sha256": "ce825914dd90b5607971b0d826139cc62ba731d57d14ecd80b0f2691c2420231"
+    },
+    {
+      "file": "15-helm-version-delimited.png",
+      "sha256": "b89c87d8749ece7a7256ff485c7ed5815a489707976e6be74562236ad75ae3de"
+    },
+    {
+      "file": "16-published-instructions.png",
+      "sha256": "d7668c453157b7681a8a9b588573dc974a2ec1e9f26318a95d4c928b2db54251"
+    },
+    {
+      "file": "16-published-instructions.txt",
+      "sha256": "411d92057f7fc0ca54b6c1599724116fce750f9a1f8a3c437f118b3e7d292a79"
+    },
+    {
+      "file": "16-delivered-code-blocks.json",
+      "sha256": "fdb9871122e65ac046c7f5f2576d3deff81bf207062277ebc65800c543b056b9"
+    },
+    {
+      "file": "tested-command-blocks.md",
+      "sha256": "e9ab31617d17bf9b728b0633a0cf26fcf0065e62f7653245acb15e7f37ec71d3"
+    }
+  ],
+  "completed_at": "2026-10-16T07:31:54.753104+00:00",
+  "public_supplement": {
+    "published_evidence_subset": true,
+    "images": 8,
+    "manual_privacy_review": "Each of the eight included screenshots was opened and visually inspected on 16 October 2026. No actual join-token value, kubeconfig content or private key was present.",
+    "reviewed_at": "2026-10-16T07:34:47.936055+00:00",
+    "canonical_33_lab_results_modified": false
+  }
+}

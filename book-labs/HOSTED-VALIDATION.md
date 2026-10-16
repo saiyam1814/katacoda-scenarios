@@ -40,6 +40,12 @@ Each final record includes setup readiness, actual CHECK advancement to the fini
 | [infra-08-secret-encryption](https://killercoda.com/saiyampathak/course/book-labs/08-secret-encryption) | 1/1 | [Screenshot](evidence/hosted-full-2026-10-08/infra-08-secret-encryption-completed.png) |
 | [infra-09-host-hardening](https://killercoda.com/saiyampathak/course/book-labs/09-host-hardening) | 1/1 | [Screenshot](evidence/hosted-full-2026-10-08/infra-09-direct-completed.jpg) |
 
+## 16 October 2026: manual bootstrap supplement
+
+The [kubeadm bootstrap lab](https://killercoda.com/saiyampathak/course/book-labs/01-kubeadm-bootstrap) now includes all 18 command blocks directly in its task instructions. In a fresh hosted session, those blocks were pasted separately and in order; the all-in-one solution and cluster-building helpers were not invoked by the learner replay. The normal background setup reset the disposable environment first. Both nodes became Ready on Kubernetes v1.35.9, DNS succeeded from both explicitly placed Pods, the control-plane taint remained, and the unchanged verifier plus actual browser CHECK passed.
+
+The [dated replay report](evidence/manual-bootstrap-2026-10-16/README.md) and [structured evidence](evidence/manual-bootstrap-2026-10-16/replay.json) bind the exact 18 block hashes, task-document hash, eight-asset observed aggregate, initial rejection and [CHECK completion](evidence/manual-bootstrap-2026-10-16/12-browser-check-completed.png). After instruction commit `bb7b8ba`, a separate fresh session delivered all 18 code blocks exactly; that follow-up checked publication only. The existing Helm v4.1.1 branch ran; the optional Helm 3.19.0 download branch did not. This supplement does not replace or re-date the 8 October canonical 33-lab/85-CHECK results, and does not claim execution of the separate native three-VM book route.
+
 ## Source and execution scope
 
 The final suite used normal hosted terminals. Earlier terminal connection failures, cached assets and command-launcher attempts are retained as history; launcher-reported output alone is not used as proof. Retakes replaced affected final records. Source fingerprints or explicit byte comparisons with the immutable tested commit bind every indexed checker to the current source.
