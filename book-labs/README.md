@@ -16,7 +16,7 @@ Wait for the terminal's **Ready** message. Read the task, attempt it, and use CH
 
 Setup failures are distinct from an incorrect answer: inspect the lab's retained `setup.log` and `error` sentinel. Native cluster installation and upgrades need package and image downloads; their introductions give longer setup estimates. The shell wait preserves the learner's terminal and its options.
 
-Labs use the supported single-node, two-node and Ubuntu backends specified in each `index.json`. Hosted Kubernetes can differ from the book's version. Bootstrap and upgrade exercises install their stated patch versions explicitly. Bootstrap uses one worker in Killercoda's supported two-VM environment. The high availability exercise runs three real control-plane containers and a load balancer on one 4GB VM; it proves quorum during member failure. See [infrastructure notes](infrastructure/README.md).
+Labs use the supported single-node, two-node and Ubuntu backends specified in each `index.json`. Hosted Kubernetes can differ from the book's version. Bootstrap and upgrade exercises install their stated patch versions explicitly. Bootstrap installs Kubernetes from scratch on one Ubuntu4GB VM; there is no worker join in that hosted lab. The high availability exercise runs three real control-plane containers and a load balancer on one 4GB VM; it proves quorum during member failure. See [infrastructure notes](infrastructure/README.md).
 
 ## Local practice and validation
 

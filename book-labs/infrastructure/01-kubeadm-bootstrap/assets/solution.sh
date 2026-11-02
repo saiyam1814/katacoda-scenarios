@@ -1,4 +1,3 @@
 #!/usr/bin/env bash
-set -eu
-here="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-bash "$here/solution1.sh"
+set -euo pipefail
+exec bash "$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)/solution1.sh"

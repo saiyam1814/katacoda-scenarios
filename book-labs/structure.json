@@ -100,7 +100,7 @@
     },
     {
       "path": "infrastructure/01-kubeadm-bootstrap",
-      "title": "CKA 01 — Initialize and join a kubeadm cluster"
+      "title": "CKA 01 — Build a single-node Kubernetes cluster on Ubuntu"
     },
     {
       "path": "infrastructure/02-cluster-upgrade",

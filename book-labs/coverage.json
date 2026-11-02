@@ -19,14 +19,14 @@
       "book": "CKA",
       "chapter": 1,
       "title": "Create a Kubernetes cluster using kubeadm",
-      "outcome": "Real kubeadm init and worker join on two VMs, v1.35.9, Cilium1.20.2; hosted adaptation uses one worker instead of two.",
+      "outcome": "Install containerd and Kubernetes v1.35.9 on one Ubuntu VM; initialise kubeadm, install Cilium1.20.2, allow ordinary workloads, and prove Service DNS and HTTP. Worker joining remains in the own-VM book appendix.",
       "steps": [
         {
           "lab": "infrastructure/01-kubeadm-bootstrap",
           "number": 1,
-          "title": "Build a functioning two-VM cluster",
+          "title": "Build a single-node cluster on Ubuntu",
           "verify": "verify1.sh",
-          "backend": "kubernetes-kubeadm-2nodes"
+          "backend": "ubuntu-4GB"
         }
       ]
     },

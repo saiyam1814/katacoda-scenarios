@@ -1,6 +1,6 @@
 {
-  "title": "CKA 01 \u2014 Initialize and join a kubeadm cluster",
-  "description": "CKA chapter 1",
+  "title": "CKA 01 \u2014 Build a single-node Kubernetes cluster on Ubuntu",
+  "description": "Install containerd, kubeadm and Cilium on one Ubuntu VM, then prove scheduling, DNS and HTTP.",
   "details": {
     "intro": {
       "text": "intro.md",
@@ -9,7 +9,7 @@
     },
     "steps": [
       {
-        "title": "Build a functioning two-VM cluster",
+        "title": "Build a single-node cluster on Ubuntu",
         "text": "step1.md",
         "verify": "verify1.sh"
       }
@@ -28,6 +28,6 @@
     }
   },
   "backend": {
-    "imageid": "kubernetes-kubeadm-2nodes"
+    "imageid": "ubuntu-4GB"
   }
 }

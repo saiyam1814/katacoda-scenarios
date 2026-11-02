@@ -4,7 +4,7 @@
     {
       "id": "cka-01-rbac",
       "path": "cka/01-rbac",
-      "title": "CKA — RBAC scopes and ServiceAccount identity",
+      "title": "CKA \u2014 RBAC scopes and ServiceAccount identity",
       "domain": "Complete chapter tasks with setup, worked solutions and separate checks.",
       "minutes": 8,
       "step_count": 3,
@@ -14,7 +14,7 @@
     {
       "id": "cka-02-service-repair",
       "path": "cka/02-service-repair",
-      "title": "CKA — Service, DNS and application troubleshooting",
+      "title": "CKA \u2014 Service, DNS and application troubleshooting",
       "domain": "Complete chapter tasks with setup, worked solutions and separate checks.",
       "minutes": 10,
       "step_count": 2,
@@ -24,7 +24,7 @@
     {
       "id": "cka-03-kustomize",
       "path": "cka/03-kustomize",
-      "title": "CKA — Kustomize application and component overlays",
+      "title": "CKA \u2014 Kustomize application and component overlays",
       "domain": "Complete chapter tasks with setup, worked solutions and separate checks.",
       "minutes": 12,
       "step_count": 2,
@@ -34,7 +34,7 @@
     {
       "id": "cka-04-persistent-volume",
       "path": "cka/04-persistent-volume",
-      "title": "CKA — Static local volumes and retained data",
+      "title": "CKA \u2014 Static local volumes and retained data",
       "domain": "Complete chapter tasks with setup, worked solutions and separate checks.",
       "minutes": 12,
       "step_count": 2,
@@ -44,7 +44,7 @@
     {
       "id": "cka-05-scheduling",
       "path": "cka/05-scheduling",
-      "title": "CKA — Selectors, direct binding, affinity and DaemonSets",
+      "title": "CKA \u2014 Selectors, direct binding, affinity and DaemonSets",
       "domain": "Complete chapter tasks with setup, worked solutions and separate checks.",
       "minutes": 8,
       "step_count": 4,
@@ -54,7 +54,7 @@
     {
       "id": "cka-06-rollout-recovery",
       "path": "cka/06-rollout-recovery",
-      "title": "CKA — Deployments, controlled updates and rollback",
+      "title": "CKA \u2014 Deployments, controlled updates and rollback",
       "domain": "Complete chapter tasks with setup, worked solutions and separate checks.",
       "minutes": 10,
       "step_count": 3,
@@ -64,7 +64,7 @@
     {
       "id": "cka-07-pod-lifecycle",
       "path": "cka/07-pod-lifecycle",
-      "title": "CKA — Pods, init containers, sidecars and shared files",
+      "title": "CKA \u2014 Pods, init containers, sidecars and shared files",
       "domain": "Complete chapter tasks with setup, worked solutions and separate checks.",
       "minutes": 40,
       "step_count": 5,
@@ -74,7 +74,7 @@
     {
       "id": "cka-08-static-pods-logs",
       "path": "cka/08-static-pods-logs",
-      "title": "CKA — Static Pod lifecycle and container logs",
+      "title": "CKA \u2014 Static Pod lifecycle and container logs",
       "domain": "Complete chapter tasks with setup, worked solutions and separate checks.",
       "minutes": 24,
       "step_count": 3,
@@ -84,7 +84,7 @@
     {
       "id": "cka-09-metrics-autoscaling",
       "path": "cka/09-metrics-autoscaling",
-      "title": "CKA — Metrics and CPU autoscaling",
+      "title": "CKA \u2014 Metrics and CPU autoscaling",
       "domain": "Complete chapter tasks with setup, worked solutions and separate checks.",
       "minutes": 16,
       "step_count": 2,
@@ -94,7 +94,7 @@
     {
       "id": "cka-10-probes-configuration",
       "path": "cka/10-probes-configuration",
-      "title": "CKA — Configuration, probes, resource limits and placement",
+      "title": "CKA \u2014 Configuration, probes, resource limits and placement",
       "domain": "Complete chapter tasks with setup, worked solutions and separate checks.",
       "minutes": 32,
       "step_count": 4,
@@ -104,7 +104,7 @@
     {
       "id": "cka-11-services-networkpolicy",
       "path": "cka/11-services-networkpolicy",
-      "title": "CKA — Service exposure and NetworkPolicy isolation",
+      "title": "CKA \u2014 Service exposure and NetworkPolicy isolation",
       "domain": "Complete chapter tasks with setup, worked solutions and separate checks.",
       "minutes": 16,
       "step_count": 2,
@@ -114,7 +114,7 @@
     {
       "id": "cka-12-csi-volumes",
       "path": "cka/12-csi-volumes",
-      "title": "CKA — CSI persistence and real filesystem expansion",
+      "title": "CKA \u2014 CSI persistence and real filesystem expansion",
       "domain": "Complete chapter tasks with setup, worked solutions and separate checks.",
       "minutes": 16,
       "step_count": 2,
@@ -124,7 +124,7 @@
     {
       "id": "cka-13-helm-certificates",
       "path": "cka/13-helm-certificates",
-      "title": "CKA — Helm lifecycle and certificate reconciliation",
+      "title": "CKA \u2014 Helm lifecycle and certificate reconciliation",
       "domain": "Complete chapter tasks with setup, worked solutions and separate checks.",
       "minutes": 16,
       "step_count": 2,
@@ -134,7 +134,7 @@
     {
       "id": "cka-14-gateway-ingress",
       "path": "cka/14-gateway-ingress",
-      "title": "CKA — Gateway routes and Ingress TLS",
+      "title": "CKA \u2014 Gateway routes and Ingress TLS",
       "domain": "Complete chapter tasks with setup, worked solutions and separate checks.",
       "minutes": 16,
       "step_count": 2,
@@ -244,17 +244,17 @@
     {
       "id": "infra-01-kubeadm-bootstrap",
       "path": "infrastructure/01-kubeadm-bootstrap",
-      "title": "CKA 01 — Initialize and join a kubeadm cluster",
+      "title": "CKA 01 \u2014 Build a single-node Kubernetes cluster on Ubuntu",
       "domain": "CKA chapter 1",
-      "minutes": 10,
+      "minutes": 35,
       "step_count": 1,
-      "backend": "kubernetes-kubeadm-2nodes",
+      "backend": "ubuntu-4GB",
       "execution": "host"
     },
     {
       "id": "infra-02-cluster-upgrade",
       "path": "infrastructure/02-cluster-upgrade",
-      "title": "CKA 10 + CKS 07 — Upgrade both kubeadm nodes",
+      "title": "CKA 10 + CKS 07 \u2014 Upgrade both kubeadm nodes",
       "domain": "CKA chapter 10 and CKS chapter 7",
       "minutes": 16,
       "step_count": 2,
@@ -264,7 +264,7 @@
     {
       "id": "infra-03-etcd-recovery",
       "path": "infrastructure/03-etcd-recovery",
-      "title": "CKA 11 — Restore a real etcd snapshot",
+      "title": "CKA 11 \u2014 Restore a real etcd snapshot",
       "domain": "CKA chapter 11",
       "minutes": 16,
       "step_count": 2,
@@ -274,7 +274,7 @@
     {
       "id": "infra-04-worker-operations",
       "path": "infrastructure/04-worker-operations",
-      "title": "CKA + CKS — Recover, drain and protect a worker",
+      "title": "CKA + CKS \u2014 Recover, drain and protect a worker",
       "domain": "CKA chapters 20 and 23; CKS chapter 24",
       "minutes": 32,
       "step_count": 4,
@@ -284,7 +284,7 @@
     {
       "id": "infra-05-ha-control-plane",
       "path": "infrastructure/05-ha-control-plane",
-      "title": "CKA 27 — Join and fail over three control planes",
+      "title": "CKA 27 \u2014 Join and fail over three control planes",
       "domain": "CKA chapter 27",
       "minutes": 24,
       "step_count": 3,
@@ -294,7 +294,7 @@
     {
       "id": "infra-06-api-repair",
       "path": "infrastructure/06-api-repair",
-      "title": "CKA 37 — Recover the API server",
+      "title": "CKA 37 \u2014 Recover the API server",
       "domain": "CKA chapter 37",
       "minutes": 10,
       "step_count": 1,
@@ -304,7 +304,7 @@
     {
       "id": "infra-07-apiserver-security",
       "path": "infrastructure/07-apiserver-security",
-      "title": "CKS 06 + 16 — Audit and image admission",
+      "title": "CKS 06 + 16 \u2014 Audit and image admission",
       "domain": "CKS chapters 6 and 16",
       "minutes": 16,
       "step_count": 2,
@@ -314,7 +314,7 @@
     {
       "id": "infra-08-secret-encryption",
       "path": "infrastructure/08-secret-encryption",
-      "title": "CKS 25 — Encrypt real etcd Secret records",
+      "title": "CKS 25 \u2014 Encrypt real etcd Secret records",
       "domain": "CKS chapter 25",
       "minutes": 10,
       "step_count": 1,
@@ -324,7 +324,7 @@
     {
       "id": "infra-09-host-hardening",
       "path": "infrastructure/09-host-hardening",
-      "title": "CKS 31 — Harden a real host service",
+      "title": "CKS 31 \u2014 Harden a real host service",
       "domain": "CKS chapter 31",
       "minutes": 10,
       "step_count": 1,

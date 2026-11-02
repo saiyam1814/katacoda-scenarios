@@ -2,13 +2,13 @@
 
 This reference maps all 38 CKA chapters and 31 CKS chapters to their actual published task steps and verification scripts. The machine-readable source is [coverage.json](coverage.json); the author maps are preserved in [source-maps](source-maps/).
 
-A mapping means the exercise is implemented. Hosted execution results are recorded separately in the validation reports and evidence directory. The bootstrap exercise uses two supported VMs, and the HA exercise uses three real control-plane containers on one VM; each task explains its topology adaptation.
+A mapping means the exercise is implemented. Hosted execution results are recorded separately in the validation reports and evidence directory. The bootstrap exercise installs Kubernetes on one Ubuntu VM, and the HA exercise uses three real control-plane containers on one VM; each task explains its topology adaptation.
 
 ## CKA
 
 | Chapter | Topic | Published task steps and checks |
 |---|---|---|
-| 1 | Create a Kubernetes cluster using kubeadm | [infrastructure/01-kubeadm-bootstrap · 1: Build a functioning two-VM cluster](infrastructure/01-kubeadm-bootstrap/step1.md) ([check](infrastructure/01-kubeadm-bootstrap/verify1.sh)) |
+| 1 | Create a Kubernetes cluster using kubeadm | [infrastructure/01-kubeadm-bootstrap · 1: Build a single-node cluster on Ubuntu](infrastructure/01-kubeadm-bootstrap/step1.md) ([check](infrastructure/01-kubeadm-bootstrap/verify1.sh)) |
 | 2 | Create a Pod and extract its image | [cka/07-pod-lifecycle · 1: Create a Pod and extract only its image](cka/07-pod-lifecycle/step1.md) ([check](cka/07-pod-lifecycle/verify-step-01.sh)) |
 | 3 | Init container | [cka/07-pod-lifecycle · 2: Prepare the web root with an init container](cka/07-pod-lifecycle/step2.md) ([check](cka/07-pod-lifecycle/verify-step-02.sh)) |
 | 4 | Multi-container Pod and native sidecar | [cka/07-pod-lifecycle · 3: Share a Pod network namespace](cka/07-pod-lifecycle/step3.md) ([check](cka/07-pod-lifecycle/verify-step-03.sh))<br>[cka/07-pod-lifecycle · 4: Use a native sidecar for shared logs](cka/07-pod-lifecycle/step4.md) ([check](cka/07-pod-lifecycle/verify-step-04.sh)) |
