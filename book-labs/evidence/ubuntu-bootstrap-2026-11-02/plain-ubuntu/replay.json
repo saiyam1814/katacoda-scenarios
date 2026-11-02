@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-02",
+  "url": "https://killercoda.com/playgrounds/scenario/ubuntu",
+  "backend": "ubuntu",
+  "observedOS": "Ubuntu24.04.5",
+  "observedCPUs": 1,
+  "observedMemory": "1.9GiB",
+  "containerd": "2.2.1",
+  "docker": "29.1.3",
+  "kubernetes": "v1.35.9",
+  "cilium": "1.20.2",
+  "helm": "v3.19.0+g3d8990f",
+  "manualSha256": "8fbda5a581de07fd443c30f5d581707df3f46d9996656b291a03d446af19a15c",
+  "blocks": [
+    {
+      "block": 1,
+      "exit": 0,
+      "proof": "01-inspection.png",
+      "commandSha256": "9d3f11d573e80e8e32af56f1e41cff7bbde1c9e658c49d18121110977bb6e869",
+      "proofSha256": "c296644fb4b034520b4e54998f9be14a8c15f6a252382fd74c498b814455bc5d"
+    },
+    {
+      "block": 2,
+      "exit": 0,
+      "proof": "02-tools.png",
+      "commandSha256": "88b04583c9b1c30b2b2c582e48156a58cd7829f416049187623014907455d94e",
+      "proofSha256": "5bd1a4fc645552be7f577f63f5fe3bcd3ff6a22a4520ea2383fd89530e20d4e7"
+    },
+    {
+      "block": 3,
+      "exit": 0,
+      "proof": "03-kernel-swap.png",
+      "commandSha256": "d2421443f50e7ae16da2ea51657ec1ee1a6d95f6a36f158ab7abf8b740fd3da2",
+      "proofSha256": "693aab439e4ff9b2a194c4694587398daa32e8511639af7f6bf47733a829d76b"
+    },
+    {
+      "block": 4,
+      "exit": 0,
+      "proof": "04-containerd-package.png",
+      "commandSha256": "49b2f34708241848a259f3926daff362aebcd40bedbe9c54760699355feaa1d2",
+      "proofSha256": "9d84f5230ace716e4c16d47304f90e54dcf68de13c3ae2814803f82e40c9e68d"
+    },
+    {
+      "block": 5,
+      "exit": 0,
+      "proof": "05-runtime.png",
+      "commandSha256": "209aff8c0c298ee32aeb76ed0adc452ae877574e679c548ef146096d68f4b1e7",
+      "proofSha256": "199263007ffa4d0f43af44748d8eaefeddd8aba032376c0b8510c516bf357bb0"
+    },
+    {
+      "block": 6,
+      "exit": 0,
+      "proof": "06-package-repository.png",
+      "commandSha256": "844c897d5dd47e07c62e2353adc13b2f60f1449df3b805aef4bdcbebad8bc43c",
+      "proofSha256": "7db5b96a39c2b2a6627a828fbc515ce3f311e3f6af605b7e8ba84f7185c8d832"
+    },
+    {
+      "block": 7,
+      "exit": 0,
+      "proof": "07-kubernetes-packages.png",
+      "commandSha256": "dfb6adc569aabacabd94dfed177164fa98360a0e1c796576e71603f1486eddf8",
+      "proofSha256": "9d6beabeb10c857fcf74455e90ce6f60845cc450c761d147cfffb12c78180e1a"
+    },
+    {
+      "block": 8,
+      "exit": 0,
+      "proof": "08-cri-ready.png",
+      "commandSha256": "62999ff74c9236717da38711ad0d14d267923f65af62d85c7a3589b937c82042",
+      "proofSha256": "92b238f74f3d8b93f646148364170be1e62f436b27d9a692d90cd6f5b83c3b8a"
+    },
+    {
+      "block": 9,
+      "exit": 0,
+      "proof": "10-kubeadm-init.png",
+      "commandSha256": "e02a956a23224c6efadc5147599e482a444cda1c54b25358338b04703a48a038",
+      "proofSha256": "b97ac323b40777293aa46e11d549a13f563ba79b96e8aff0451cafc2fbe99edd"
+    },
+    {
+      "block": 10,
+      "exit": 0,
+      "proof": "11-kubectl-node.png",
+      "commandSha256": "be1282a9a92c608ec46262a57db3385afc1b1e0aa4f38bfe3b5998183781e3b6",
+      "proofSha256": "e1b454d2f1c7597b7e779be304aaef77b4cbf781dc454486209d890f3a82644e"
+    },
+    {
+      "block": 11,
+      "exit": 0,
+      "proof": "12-helm-checksum.png",
+      "commandSha256": "9fc67d750a571c28986b794ed6086ebc22b88a7d650c357e5ad1f421394f61ab",
+      "proofSha256": "6a2645e2eed341fdf59a26c663acf458ebd151d9a87269183605e3b1a429caa6"
+    },
+    {
+      "block": 12,
+      "exit": 0,
+      "proof": "13-cilium-installed.png",
+      "commandSha256": "5dd4e441fd2beb7e5abf72f6804a0c54b1543015803fd9c90d786dc02ad1f705",
+      "proofSha256": "260a52c2c1cfac5da4df6608287d6d994c6d8d7add523f03c7e300f198397a46"
+    },
+    {
+      "block": 13,
+      "exit": 0,
+      "proof": "14-ready-network.png",
+      "commandSha256": "d25185ca21126d824d1a9362f09fe45d82c806df74ea10548a3e6d6e74164378",
+      "proofSha256": "56de0e265046da95e8307eb5bb00cb238a8eefb64dea32f167523561b19f91e5"
+    },
+    {
+      "block": 14,
+      "exit": 0,
+      "proof": "15-application-ready.png",
+      "commandSha256": "7abd1a286450ff91d80c977c78d2c14fc372dc70879f2fa89e5670739dcf2854",
+      "proofSha256": "26ef2188d538a2eadc3e923a61448c636e7ba885329a1fb74ec206ffe3e70df5"
+    },
+    {
+      "block": 15,
+      "exit": 0,
+      "proof": "16-dns-http.png",
+      "commandSha256": "debdf093c5b4c45a6056ba56ee1e0b7b37760aeeec714d767deafb0622c1af23",
+      "proofSha256": "461a62a1517512df3980a69f1a6459e081327fdff45938073016c3581f65c019"
+    },
+    {
+      "block": 16,
+      "exit": 0,
+      "proof": "17-final-verifier.png",
+      "commandSha256": "cf7a32982801b28bb071b496420934ffb46c2d6bd730be9675530bdc23ccd32c",
+      "proofSha256": "9d0348a83953c4768deb8643d13c0d5810d609f69769cadeebf8a18eaa42ff69"
+    }
+  ],
+  "all16BlocksPassed": true,
+  "browserCheckAvailable": false,
+  "verification": "Direct final verifier passed within its9second wrapper; both DNSlookups and realServiceHTTP passed.",
+  "checkerAggregate": {
+    "observed": "442528d5bb46ba51aa349c22a2d441f7a1c32223c6c311295eef94fcb430570b",
+    "names": [
+      "infra.sh",
+      "setup.sh",
+      "verify1.sh",
+      "verify.py"
+    ],
+    "scope": "Four manually transferred checker/setupfiles only; not every lab asset."
+  },
+  "initialCheck": {
+    "unsolvedExit": 1,
+    "observedCheckerAggregate": "83ae3da488bde230d4c994d4414ca8a40930b5547f7dff252ca92438c997a722",
+    "assetNames": [
+      "infra.sh",
+      "setup.sh",
+      "verify1.sh",
+      "verify.py"
+    ],
+    "scope": "Before kubeadm init, the first transfer added one trailingblankline to each checkerfile. Initial rejection observed. Exact bytes were retransferred and aggregate matched before final verifier."
+  },
+  "solutionInvoked": false,
+  "extraCommands": "Inspection, markers, screenshotcapture, checkerfiletransfer, prerequisite-onlysetup and fingerprintcommands; no hiddenclusterbuilder.",
+  "hashSchema": "commandSha256 hashes the exact visible Bash block including its final newline; proofSha256 hashes saved screenshot PNG bytes.",
+  "cleanup": {
+    "exitScenarioConfirmed": true,
+    "terminalRemoved": true
+  }
+}

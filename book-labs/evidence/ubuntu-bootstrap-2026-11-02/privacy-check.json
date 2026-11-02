@@ -1,0 +1,510 @@
+{
+  "schema_version": 1,
+  "reviewer": "Independent CKS/book evidence review agent",
+  "cutoff_utc": "2026-11-02T11:28:38.685376+00:00",
+  "result": "pass",
+  "scope": "Visual credential review of37 screenshot files and integrity consistency checks for both recorded replays, staged command/assets and completion screenshot. No VM execution or repository mutation by this reviewer.",
+  "image_count": 37,
+  "runs": [
+    {
+      "run": "plain-ubuntu",
+      "images": [
+        {
+          "path": "plain-ubuntu/01-inspection.png",
+          "sha256": "c296644fb4b034520b4e54998f9be14a8c15f6a252382fd74c498b814455bc5d",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/02-tools.png",
+          "sha256": "5bd1a4fc645552be7f577f63f5fe3bcd3ff6a22a4520ea2383fd89530e20d4e7",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/03-kernel-swap.png",
+          "sha256": "693aab439e4ff9b2a194c4694587398daa32e8511639af7f6bf47733a829d76b",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/04-containerd-package.png",
+          "sha256": "9d84f5230ace716e4c16d47304f90e54dcf68de13c3ae2814803f82e40c9e68d",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/05-runtime.png",
+          "sha256": "199263007ffa4d0f43af44748d8eaefeddd8aba032376c0b8510c516bf357bb0",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/06-package-repository.png",
+          "sha256": "7db5b96a39c2b2a6627a828fbc515ce3f311e3f6af605b7e8ba84f7185c8d832",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/07-kubernetes-packages.png",
+          "sha256": "9d6beabeb10c857fcf74455e90ce6f60845cc450c761d147cfffb12c78180e1a",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/08-cri-ready.png",
+          "sha256": "92b238f74f3d8b93f646148364170be1e62f436b27d9a692d90cd6f5b83c3b8a",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/09-initial-check.png",
+          "sha256": "b7c98a91e84ec8e190ab544049614aa078430f0e145cf7d35ad942fb7bf48026",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/10-kubeadm-init.png",
+          "sha256": "b97ac323b40777293aa46e11d549a13f563ba79b96e8aff0451cafc2fbe99edd",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/11-kubectl-node.png",
+          "sha256": "e1b454d2f1c7597b7e779be304aaef77b4cbf781dc454486209d890f3a82644e",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/12-helm-checksum.png",
+          "sha256": "6a2645e2eed341fdf59a26c663acf458ebd151d9a87269183605e3b1a429caa6",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/13-cilium-installed.png",
+          "sha256": "260a52c2c1cfac5da4df6608287d6d994c6d8d7add523f03c7e300f198397a46",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/14-ready-network.png",
+          "sha256": "56de0e265046da95e8307eb5bb00cb238a8eefb64dea32f167523561b19f91e5",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/15-application-ready.png",
+          "sha256": "26ef2188d538a2eadc3e923a61448c636e7ba885329a1fb74ec206ffe3e70df5",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/16-dns-http.png",
+          "sha256": "461a62a1517512df3980a69f1a6459e081327fdff45938073016c3581f65c019",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "plain-ubuntu/17-final-verifier.png",
+          "sha256": "9d0348a83953c4768deb8643d13c0d5810d609f69769cadeebf8a18eaa42ff69",
+          "visual_review": "no_visible_actual_secrets"
+        }
+      ],
+      "images_visually_reviewed": 17,
+      "review_method": "Complete original-resolution screenshots viewed by the reviewer; no OCR result used.",
+      "replay_path": "plain-ubuntu/replay.json",
+      "replay_sha256": "69872e6813f031c98fc1d07a93c87194a0e2ea5aa7602a5a2f01d8a5ba09e7b4",
+      "command_blocks_checked": 16,
+      "command_hash_matches": 16,
+      "proof_hash_matches": 16,
+      "reported_zero_exit_blocks": 16,
+      "manual_sha256": "8fbda5a581de07fd443c30f5d581707df3f46d9996656b291a03d446af19a15c",
+      "privacy_findings": [],
+      "visual_review_provenance": "Previously viewed all17 images in full; exact SHA256 equality confirmed against that review and the curated copies during this audit.",
+      "execution_scope": "Standard Ubuntu playground, direct verifier; no course CHECK. Four checker/setup files manually transferred. Initial trailing-newline transfer history remains explicit."
+    },
+    {
+      "run": "published-ubuntu",
+      "images": [
+        {
+          "path": "published-ubuntu/01-fresh-unsolved-assets.png",
+          "sha256": "0d2940915d986f185e7b812d37904919ac95ea67cdfa6eeee81ab807c6c9a2d4",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/02-browser-initial-rejected.png",
+          "sha256": "e42630b165dc178f7d7c6a097a6c44be29486a7c34ac9e58e6db079a6df4c455",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/03-block01.png",
+          "sha256": "db1831f9b4aa137b611c74dcb981f89f7d5c2968210046a7a524a30f95f23289",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/04-block02.png",
+          "sha256": "abd262f4383b608375f57336534c7796e10a6f9b4cb2026dc88c415c51c54617",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/05-block03.png",
+          "sha256": "4c6e31d99497a5cf6902a318bc3c2ed766ce6f788d54527a095ccc8166935611",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/06-block04.png",
+          "sha256": "fd126a2ccfa329ff6e7c74be0a2b3c7daac8a53cff532ef154b21e56e4861564",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/07-block05.png",
+          "sha256": "51873f9d3c8f81a2e84684801f8b140c376d4f4e3617b1f6f8a8412fb8434496",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/08-block06.png",
+          "sha256": "73ada9c58cd6b9ec06583079c699120e7a95e16090d0a2478d885e51ec7e2dce",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/09-block07.png",
+          "sha256": "60e79d2fd895720c04a95029f82032089a5e763beff59aa235f2537e5d53b1a0",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/10-block08.png",
+          "sha256": "3045bc43e10a413a8907648060f0cadcb16497cbe0ef3d38e26e6b338d3e9780",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/11-block09.png",
+          "sha256": "4e0a6794bea34ee5b9dad2bfe2027a5587ce7ce623ff445c39bd09f566e8dc65",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/12-block10.png",
+          "sha256": "2856c0d55b6f817b28c3f4798be6147e3fbdb102f4ef1ed90c1c971f095ae5bc",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/13-block11.png",
+          "sha256": "36c81df8404d936cc636da6be7c38349b090c166560ce44c9e91348b679a34cf",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/14-block12.png",
+          "sha256": "cf3558e1d702dbfbdec5da10f93876aedc6eb90359f061b0d5c037c8ea2283c2",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/15-block13.png",
+          "sha256": "30407966a22e00bc2150da2437fcc31fae36429676f70dd8434e53b3aa847ca9",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/16-block14.png",
+          "sha256": "3a24a5644d278e06868fc56f9a4b7987df4e4662e70b7b594c92bc19ee0ac6e4",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/17-block15.png",
+          "sha256": "f5f1d622101f25d042320e9adbf61a7c8cdbd1b5e1e7ed175281511a9bd53fba",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/18-block16.png",
+          "sha256": "c7be3d804ec3d77a733d3dcace26b71ba9a05dc94be612229c96a955b0c51295",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/19-final-assets.png",
+          "sha256": "62c9ee6fb71b7447a2822ca94b6aa1a8f30dce55c45cf0f0616f253392f8f232",
+          "visual_review": "no_visible_actual_secrets"
+        },
+        {
+          "path": "published-ubuntu/20-browser-check-complete.png",
+          "sha256": "ce97d002d2e3ff1cb7ad931eb25cfdb54ae323121dc6ae174d92896d55631123",
+          "visual_review": "no_visible_actual_secrets"
+        }
+      ],
+      "images_visually_reviewed": 20,
+      "review_method": "Complete original-resolution screenshots viewed by the reviewer; no OCR result used.",
+      "replay_path": "published-ubuntu/replay.json",
+      "replay_sha256": "b0e20b5f7471b3efe2a1404da56ed5f62b615be16afe80eb6e142c70bba85e25",
+      "command_blocks_checked": 16,
+      "command_hash_matches": 16,
+      "proof_hash_matches": 16,
+      "reported_zero_exit_blocks": 16,
+      "manual_sha256": "8fbda5a581de07fd443c30f5d581707df3f46d9996656b291a03d446af19a15c",
+      "privacy_findings": [],
+      "visual_review_provenance": "All20 full screenshots independently viewed at original resolution in this review.",
+      "asset_verification": {
+        "all_six_current_assets_match": true,
+        "ordered_assets": [
+          "infra.sh",
+          "setup.sh",
+          "solution.sh",
+          "solution1.sh",
+          "verify.py",
+          "verify1.sh"
+        ],
+        "sha256": {
+          "infra.sh": "89b82a7bbe98aa8a78de44889fc564d5df7d72cd8a265ea18ac0fa9f76dfdb37",
+          "setup.sh": "20206c4ca56e0697c3e07ce0de07afc9978d3784b0b72a6589f8b4bebd18db3e",
+          "solution.sh": "546c859b29f047beb36116deaba17e0bd854c690578397db51ced3404ad2f83f",
+          "solution1.sh": "5c0d9db31194d1cd6cbf8232f036da49624617cd300de1a1601ac3c8ed44137b",
+          "verify.py": "630f4f3a1e69d1ec7e33f0e0f7a5a783590ef92d8c5b5d01b425be884dd241cb",
+          "verify1.sh": "a8d25adec36a735435b69c9917b2d4f444f9df9313a17a1f3aeeeae0f0e65987"
+        },
+        "aggregate_sha256": "ad24c9a72c94a285e331d7d1d57e38117ca87cc244236fd8c329bcbdb93a7be2",
+        "aggregate_format": "SHA256 of sha256sum output: lowercase file digest, two spaces, basename, newline, in recorded order.",
+        "visible_before_after_proofs": [
+          "published-ubuntu/01-fresh-unsolved-assets.png",
+          "published-ubuntu/19-final-assets.png"
+        ],
+        "visual_aggregate_matches": true,
+        "automatic_delivery": "Recorded as automatic; before/after visible aggregate is consistent with the exact staged six assets. Reviewer did not operate this VM."
+      },
+      "completion": {
+        "path": "published-ubuntu/20-browser-check-complete.png",
+        "sha256": "ce97d002d2e3ff1cb7ad931eb25cfdb54ae323121dc6ae174d92896d55631123",
+        "visible_heading": "Cluster created",
+        "visible_direct_verifier_result": "PASS: one Ready kubeadm node, containerd, Cilium, scheduling, DNS and Service HTTP",
+        "browser_steps_reported": [
+          1
+        ],
+        "completion_screenshot_consistent": true
+      },
+      "execution_scope": "Published one-VM ubuntu-4GB course; literal16 manual blocks, no solution helper; initial failure visible, then DNS/HTTP, direct verifier success and final course completion screen visible."
+    }
+  ],
+  "source_manual": {
+    "path": "lab/step1.md (relative to staging base)",
+    "sha256": "8fbda5a581de07fd443c30f5d581707df3f46d9996656b291a03d446af19a15c",
+    "bash_blocks": 16
+  },
+  "privacy_observations": [
+    "No visible actual bootstrap-token value, JWT, private-key body/header, kubeconfig credential contents or password was found in the37 reviewed screenshots.",
+    "kubeadm output displays <value withheld> for the bootstrap token. The visible CA discovery hash is public trust material.",
+    "Private disposable VM, Pod and Service IP addresses are visible; these are not authentication secrets."
+  ],
+  "ocr": {
+    "used_for_conclusion": false,
+    "method": "Visual-only screenshot review; no OCR claim."
+  },
+  "text_pattern_scan": {
+    "files": 4,
+    "patterns": [
+      "bootstrap_token",
+      "jwt",
+      "private_key_header"
+    ],
+    "hit_counts": {
+      "bootstrap_token": 0,
+      "jwt": 0,
+      "private_key_header": 0
+    },
+    "scope": "JSON/Markdown text files only; these counts are not OCR or image-scan results."
+  },
+  "curated_copy_integrity": "All37 PNGs and both replay JSONs byte-identical to the reviewed source captures.",
+  "file_snapshot": [
+    {
+      "path": "README.md",
+      "sha256": "f02ccaa418fb137f63a06e12cab8b1a2b0c04bdccd0d764b81245c8798587529",
+      "bytes": 1971
+    },
+    {
+      "path": "plain-ubuntu/01-inspection.png",
+      "sha256": "c296644fb4b034520b4e54998f9be14a8c15f6a252382fd74c498b814455bc5d",
+      "bytes": 128876
+    },
+    {
+      "path": "plain-ubuntu/02-tools.png",
+      "sha256": "5bd1a4fc645552be7f577f63f5fe3bcd3ff6a22a4520ea2383fd89530e20d4e7",
+      "bytes": 166314
+    },
+    {
+      "path": "plain-ubuntu/03-kernel-swap.png",
+      "sha256": "693aab439e4ff9b2a194c4694587398daa32e8511639af7f6bf47733a829d76b",
+      "bytes": 137523
+    },
+    {
+      "path": "plain-ubuntu/04-containerd-package.png",
+      "sha256": "9d84f5230ace716e4c16d47304f90e54dcf68de13c3ae2814803f82e40c9e68d",
+      "bytes": 136750
+    },
+    {
+      "path": "plain-ubuntu/05-runtime.png",
+      "sha256": "199263007ffa4d0f43af44748d8eaefeddd8aba032376c0b8510c516bf357bb0",
+      "bytes": 127137
+    },
+    {
+      "path": "plain-ubuntu/06-package-repository.png",
+      "sha256": "7db5b96a39c2b2a6627a828fbc515ce3f311e3f6af605b7e8ba84f7185c8d832",
+      "bytes": 152335
+    },
+    {
+      "path": "plain-ubuntu/07-kubernetes-packages.png",
+      "sha256": "9d6beabeb10c857fcf74455e90ce6f60845cc450c761d147cfffb12c78180e1a",
+      "bytes": 155373
+    },
+    {
+      "path": "plain-ubuntu/08-cri-ready.png",
+      "sha256": "92b238f74f3d8b93f646148364170be1e62f436b27d9a692d90cd6f5b83c3b8a",
+      "bytes": 116618
+    },
+    {
+      "path": "plain-ubuntu/09-initial-check.png",
+      "sha256": "b7c98a91e84ec8e190ab544049614aa078430f0e145cf7d35ad942fb7bf48026",
+      "bytes": 60722
+    },
+    {
+      "path": "plain-ubuntu/10-kubeadm-init.png",
+      "sha256": "b97ac323b40777293aa46e11d549a13f563ba79b96e8aff0451cafc2fbe99edd",
+      "bytes": 208612
+    },
+    {
+      "path": "plain-ubuntu/11-kubectl-node.png",
+      "sha256": "e1b454d2f1c7597b7e779be304aaef77b4cbf781dc454486209d890f3a82644e",
+      "bytes": 189002
+    },
+    {
+      "path": "plain-ubuntu/12-helm-checksum.png",
+      "sha256": "6a2645e2eed341fdf59a26c663acf458ebd151d9a87269183605e3b1a429caa6",
+      "bytes": 144869
+    },
+    {
+      "path": "plain-ubuntu/13-cilium-installed.png",
+      "sha256": "260a52c2c1cfac5da4df6608287d6d994c6d8d7add523f03c7e300f198397a46",
+      "bytes": 132253
+    },
+    {
+      "path": "plain-ubuntu/14-ready-network.png",
+      "sha256": "56de0e265046da95e8307eb5bb00cb238a8eefb64dea32f167523561b19f91e5",
+      "bytes": 145392
+    },
+    {
+      "path": "plain-ubuntu/15-application-ready.png",
+      "sha256": "26ef2188d538a2eadc3e923a61448c636e7ba885329a1fb74ec206ffe3e70df5",
+      "bytes": 157386
+    },
+    {
+      "path": "plain-ubuntu/16-dns-http.png",
+      "sha256": "461a62a1517512df3980a69f1a6459e081327fdff45938073016c3581f65c019",
+      "bytes": 114604
+    },
+    {
+      "path": "plain-ubuntu/17-final-verifier.png",
+      "sha256": "9d0348a83953c4768deb8643d13c0d5810d609f69769cadeebf8a18eaa42ff69",
+      "bytes": 61910
+    },
+    {
+      "path": "plain-ubuntu/replay.json",
+      "sha256": "69872e6813f031c98fc1d07a93c87194a0e2ea5aa7602a5a2f01d8a5ba09e7b4",
+      "bytes": 6033
+    },
+    {
+      "path": "published-ubuntu/01-fresh-unsolved-assets.png",
+      "sha256": "0d2940915d986f185e7b812d37904919ac95ea67cdfa6eeee81ab807c6c9a2d4",
+      "bytes": 96054
+    },
+    {
+      "path": "published-ubuntu/02-browser-initial-rejected.png",
+      "sha256": "e42630b165dc178f7d7c6a097a6c44be29486a7c34ac9e58e6db079a6df4c455",
+      "bytes": 101035
+    },
+    {
+      "path": "published-ubuntu/03-block01.png",
+      "sha256": "db1831f9b4aa137b611c74dcb981f89f7d5c2968210046a7a524a30f95f23289",
+      "bytes": 161800
+    },
+    {
+      "path": "published-ubuntu/04-block02.png",
+      "sha256": "abd262f4383b608375f57336534c7796e10a6f9b4cb2026dc88c415c51c54617",
+      "bytes": 182167
+    },
+    {
+      "path": "published-ubuntu/05-block03.png",
+      "sha256": "4c6e31d99497a5cf6902a318bc3c2ed766ce6f788d54527a095ccc8166935611",
+      "bytes": 163480
+    },
+    {
+      "path": "published-ubuntu/06-block04.png",
+      "sha256": "fd126a2ccfa329ff6e7c74be0a2b3c7daac8a53cff532ef154b21e56e4861564",
+      "bytes": 155458
+    },
+    {
+      "path": "published-ubuntu/07-block05.png",
+      "sha256": "51873f9d3c8f81a2e84684801f8b140c376d4f4e3617b1f6f8a8412fb8434496",
+      "bytes": 150298
+    },
+    {
+      "path": "published-ubuntu/08-block06.png",
+      "sha256": "73ada9c58cd6b9ec06583079c699120e7a95e16090d0a2478d885e51ec7e2dce",
+      "bytes": 175631
+    },
+    {
+      "path": "published-ubuntu/09-block07.png",
+      "sha256": "60e79d2fd895720c04a95029f82032089a5e763beff59aa235f2537e5d53b1a0",
+      "bytes": 176354
+    },
+    {
+      "path": "published-ubuntu/10-block08.png",
+      "sha256": "3045bc43e10a413a8907648060f0cadcb16497cbe0ef3d38e26e6b338d3e9780",
+      "bytes": 135572
+    },
+    {
+      "path": "published-ubuntu/11-block09.png",
+      "sha256": "4e0a6794bea34ee5b9dad2bfe2027a5587ce7ce623ff445c39bd09f566e8dc65",
+      "bytes": 222972
+    },
+    {
+      "path": "published-ubuntu/12-block10.png",
+      "sha256": "2856c0d55b6f817b28c3f4798be6147e3fbdb102f4ef1ed90c1c971f095ae5bc",
+      "bytes": 200197
+    },
+    {
+      "path": "published-ubuntu/13-block11.png",
+      "sha256": "36c81df8404d936cc636da6be7c38349b090c166560ce44c9e91348b679a34cf",
+      "bytes": 161575
+    },
+    {
+      "path": "published-ubuntu/14-block12.png",
+      "sha256": "cf3558e1d702dbfbdec5da10f93876aedc6eb90359f061b0d5c037c8ea2283c2",
+      "bytes": 153278
+    },
+    {
+      "path": "published-ubuntu/15-block13.png",
+      "sha256": "30407966a22e00bc2150da2437fcc31fae36429676f70dd8434e53b3aa847ca9",
+      "bytes": 168829
+    },
+    {
+      "path": "published-ubuntu/16-block14.png",
+      "sha256": "3a24a5644d278e06868fc56f9a4b7987df4e4662e70b7b594c92bc19ee0ac6e4",
+      "bytes": 178481
+    },
+    {
+      "path": "published-ubuntu/17-block15.png",
+      "sha256": "f5f1d622101f25d042320e9adbf61a7c8cdbd1b5e1e7ed175281511a9bd53fba",
+      "bytes": 134164
+    },
+    {
+      "path": "published-ubuntu/18-block16.png",
+      "sha256": "c7be3d804ec3d77a733d3dcace26b71ba9a05dc94be612229c96a955b0c51295",
+      "bytes": 136065
+    },
+    {
+      "path": "published-ubuntu/19-final-assets.png",
+      "sha256": "62c9ee6fb71b7447a2822ca94b6aa1a8f30dce55c45cf0f0616f253392f8f232",
+      "bytes": 147179
+    },
+    {
+      "path": "published-ubuntu/20-browser-check-complete.png",
+      "sha256": "ce97d002d2e3ff1cb7ad931eb25cfdb54ae323121dc6ae174d92896d55631123",
+      "bytes": 125489
+    },
+    {
+      "path": "published-ubuntu/replay.json",
+      "sha256": "b0e20b5f7471b3efe2a1404da56ed5f62b615be16afe80eb6e142c70bba85e25",
+      "bytes": 5979
+    },
+    {
+      "path": "results.json",
+      "sha256": "acda8067eecac7fd531a300219c40c2633fe40d729c8b1c381b41e2fb425cfe1",
+      "bytes": 2732
+    }
+  ],
+  "limits": [
+    "Visual privacy review covers visible pixels only; hidden scrollback and VM files were not examined.",
+    "Screenshots support the recorded sequence and completion screen; the reviewer did not independently click CHECK or execute commands.",
+    "Individual delivered asset hashes are not all printed separately in the screenshots; the full six-file ordered aggregate is visible before and after, and matches independently computed staged asset hashes.",
+    "The plain-Ubuntu replay remains distinct from the published course replay and does not claim a browser CHECK.",
+    "No new full-course33-lab replay is claimed; this report covers only the one-VM bootstrap evidence.",
+    "No archive review is included."
+  ]
+}

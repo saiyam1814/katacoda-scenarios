@@ -1,0 +1,50 @@
+[
+  {
+    "id": "infra-01-kubeadm-bootstrap",
+    "path": "infrastructure/01-kubeadm-bootstrap",
+    "date": "2026-11-02",
+    "url": "https://killercoda.com/saiyampathak/course/book-labs/01-kubeadm-bootstrap",
+    "backend": "ubuntu-4GB",
+    "observedCPUs": 1,
+    "observedMemory": "3.8GiB",
+    "setupReady": true,
+    "completed": true,
+    "browserStepsPassed": [
+      1
+    ],
+    "unsolvedExitCodes": [
+      1
+    ],
+    "initialBrowserCheckStayedOnTask": true,
+    "sourceCommit": "01cf7fe07bfde1ca2020e71fd66fd2856ef2bbd8",
+    "executionMethod": "Executed all 16 exact published task blocks in order through Chrome terminal. No solution helper invoked. Asset aggregate was observed before and after the replay; automatic setup performed prerequisite checks only.",
+    "manualSha256": "8fbda5a581de07fd443c30f5d581707df3f46d9996656b291a03d446af19a15c",
+    "commandBlocksPassed": 16,
+    "solutionInvoked": false,
+    "automaticAssetDelivery": true,
+    "hostedAllAssetsManifestSha256": "ad24c9a72c94a285e331d7d1d57e38117ca87cc244236fd8c329bcbdb93a7be2",
+    "assetManifestOrdering": [
+      "infra.sh",
+      "setup.sh",
+      "solution.sh",
+      "solution1.sh",
+      "verify.py",
+      "verify1.sh"
+    ],
+    "allAssetSha256": {
+      "infra.sh": "89b82a7bbe98aa8a78de44889fc564d5df7d72cd8a265ea18ac0fa9f76dfdb37",
+      "setup.sh": "20206c4ca56e0697c3e07ce0de07afc9978d3784b0b72a6589f8b4bebd18db3e",
+      "solution.sh": "546c859b29f047beb36116deaba17e0bd854c690578397db51ced3404ad2f83f",
+      "solution1.sh": "5c0d9db31194d1cd6cbf8232f036da49624617cd300de1a1601ac3c8ed44137b",
+      "verify.py": "630f4f3a1e69d1ec7e33f0e0f7a5a783590ef92d8c5b5d01b425be884dd241cb",
+      "verify1.sh": "a8d25adec36a735435b69c9917b2d4f444f9df9313a17a1f3aeeeae0f0e65987"
+    },
+    "allAssetsMatched": true,
+    "screenshot": "evidence/ubuntu-bootstrap-2026-11-02/published-ubuntu/20-browser-check-complete.png",
+    "screenshotSha256": "ce97d002d2e3ff1cb7ad931eb25cfdb54ae323121dc6ae174d92896d55631123",
+    "publishedReplay": "evidence/ubuntu-bootstrap-2026-11-02/published-ubuntu/replay.json",
+    "plainUbuntuReplay": "evidence/ubuntu-bootstrap-2026-11-02/plain-ubuntu/replay.json",
+    "scope": "Fresh one-VM published bootstrap replay on 2 November 2026. This replaces the older two-VM bootstrap evidence for current-source validation. The other 32 labs retain their original dated execution records.",
+    "plainUbuntuScope": "Independent standard Ubuntu run: 1 CPU, 1.9 GiB RAM; all 16 literal blocks and direct verifier passed. The official playground has no browser CHECK; four checker/setup files were manually transferred. See replay.json for the initial trailing-newline transfer and corrected final aggregate."
+  }
+]

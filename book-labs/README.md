@@ -49,7 +49,7 @@ Without `--lab`, the smoke runner selects API exercises. Host execution addition
 
 ## Evidence
 
-[Local validation](VALIDATION.md) and [hosted validation](HOSTED-VALIDATION.md) distinguish source checks, real local runs and Chrome runs through Killercoda. The expanded collection's evidence is under `evidence/local-full-2026-10-08` and `evidence/hosted-full-2026-10-08`. Results from the original 12-lab pack remain dated historical evidence. A terminal check passing and the browser reaching **Scenario completed** are recorded separately.
+[Local validation](VALIDATION.md) and [hosted validation](HOSTED-VALIDATION.md) distinguish source checks, real local runs and Chrome runs through Killercoda. The expanded collection's evidence is under `evidence/local-full-2026-10-08` and `evidence/hosted-full-2026-10-08`. The [2 November Ubuntu bootstrap replay](evidence/ubuntu-bootstrap-2026-11-02/README.md) supersedes the earlier two-VM bootstrap. The [current assembly](evidence/current/results.json) combines its one CHECK with 84 CHECKs from 32 unchanged October labs; this is not a full November rerun. Results from the original 12-lab pack remain dated historical evidence. A terminal check passing and the browser reaching **Scenario completed** are recorded separately.
 
 After changing a lab, test its published assets in a fresh hosted environment. Killercoda can serve older cached source shortly after a push, so confirm that the expected step scripts and task version arrived before counting the run. Verify Ready, the initial failure, the supplied solution and each browser CHECK.
 

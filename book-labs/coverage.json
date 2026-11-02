@@ -1176,5 +1176,18 @@
         }
       ]
     }
+  ],
+  "revision_notes": [
+    {
+      "date": "2026-11-02",
+      "book": "CKA",
+      "chapter": 1,
+      "lab": "infrastructure/01-kubeadm-bootstrap",
+      "change": "Replace the hosted two-VM bootstrap with a single-node Ubuntu4GB manual installation; retain the own-VM multi-node recipe in the book appendix.",
+      "scope": "Only CKA chapter 1 mapping/backend/outcome is overridden. Original edition, generated_at and generated_from maps remain dated 8 October provenance; they do not describe the revised bootstrap.",
+      "historical_source_map": "source-maps/infrastructure-full-lab-map.json",
+      "runtime_scope": "The 8 October bootstrap and 16 October manual replay validate the superseded two-VM version. On 2 November, all 16 manual blocks passed on plain Ubuntu and in a fresh published Ubuntu4GB lab; the published run matched all six automatically delivered assets and passed the actual browser CHECK. The other 32 labs retain their dated October records.",
+      "runtime_evidence": "evidence/ubuntu-bootstrap-2026-11-02/results.json"
+    }
   ]
 }

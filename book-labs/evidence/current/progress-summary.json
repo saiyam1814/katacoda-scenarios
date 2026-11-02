@@ -1,0 +1,13 @@
+{
+  "labs": 33,
+  "steps": 85,
+  "completed": 33,
+  "completedChecks": 85,
+  "remaining": [],
+  "evidenceScope": "Current-source assembly of dated historical runs and available targeted supplements; this is not a new full-course replay.",
+  "historicalInput": "evidence/hosted-full-2026-10-08",
+  "supplementInputs": [
+    "evidence/ubuntu-bootstrap-2026-11-02/results.json"
+  ],
+  "outputDirectory": "evidence/current"
+}

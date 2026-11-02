@@ -1,4 +1,14 @@
-# Full-course hosted Chrome validation
+# Hosted Chrome validation
+
+## 2 November 2026: current single-node Ubuntu bootstrap
+
+The revised [bootstrap lab](https://killercoda.com/saiyampathak/course/book-labs/01-kubeadm-bootstrap) uses one Ubuntu4GB VM. In a fresh published session, all 16 visible task blocks were executed separately and exited 0. The initial unsolved CHECK was rejected; Kubernetes v1.35.9, Cilium 1.20.2, cluster DNS and Service HTTP passed the direct verifier and the actual browser CHECK reached **Cluster created**. No solution helper was invoked. All six automatically delivered assets matched source commit `01cf7fe07bfde1ca2020e71fd66fd2856ef2bbd8` before and after the replay. The observed backend supplied one CPU and about 3.8 GiB RAM.
+
+The [dated report](evidence/ubuntu-bootstrap-2026-11-02/README.md), [raw result](evidence/ubuntu-bootstrap-2026-11-02/results.json) and [completion screenshot](evidence/ubuntu-bootstrap-2026-11-02/published-ubuntu/20-browser-check-complete.png) preserve this run. A separate plain-Ubuntu replay passed the same 16 blocks and direct verifier on about 1.9 GiB RAM; that playground had no course CHECK. Its four-file manual transfer proof is distinct from the published run's six automatically delivered assets. The [privacy review](evidence/ubuntu-bootstrap-2026-11-02/privacy-check.json) covers all 37 new replay images.
+
+The [current assembly](evidence/current/results.json) contains **33 completed labs / 85 CHECKs**: 32 unchanged October records / 84 CHECKs and the new November bootstrap / one CHECK. This is not a full November replay. The following October results remain historical; both earlier bootstrap records describe the superseded two-VM exercise.
+
+## 8 October 2026: historical full-course suite
 
 Recorded 8 October 2026. **All 33 published labs passed all 85 browser CHECKs in Chrome**, covering all 69 book scenarios plus the supporting offline audit exercise. The [companion course](https://killercoda.com/saiyampathak/course/book-labs) contains 32 practical labs and one offline exercise.
 
@@ -42,7 +52,7 @@ Each final record includes setup readiness, actual CHECK advancement to the fini
 
 ## 16 October 2026: manual bootstrap supplement
 
-The [kubeadm bootstrap lab](https://killercoda.com/saiyampathak/course/book-labs/01-kubeadm-bootstrap) now includes all 18 command blocks directly in its task instructions. In a fresh hosted session, those blocks were pasted separately and in order; the all-in-one solution and cluster-building helpers were not invoked by the learner replay. The normal background setup reset the disposable environment first. Both nodes became Ready on Kubernetes v1.35.9, DNS succeeded from both explicitly placed Pods, the control-plane taint remained, and the unchanged verifier plus actual browser CHECK passed.
+The [kubeadm bootstrap lab](https://killercoda.com/saiyampathak/course/book-labs/01-kubeadm-bootstrap) at that date included all 18 command blocks directly in its task instructions. In a fresh hosted session, those blocks were pasted separately and in order; the all-in-one solution and cluster-building helpers were not invoked by the learner replay. The normal background setup reset the disposable environment first. Both nodes became Ready on Kubernetes v1.35.9, DNS succeeded from both explicitly placed Pods, the control-plane taint remained, and the unchanged verifier plus actual browser CHECK passed.
 
 The [dated replay report](evidence/manual-bootstrap-2026-10-16/README.md) and [structured evidence](evidence/manual-bootstrap-2026-10-16/replay.json) bind the exact 18 block hashes, task-document hash, eight-asset observed aggregate, initial rejection and [CHECK completion](evidence/manual-bootstrap-2026-10-16/12-browser-check-completed.png). After instruction commit `bb7b8ba`, a separate fresh session delivered all 18 code blocks exactly; that follow-up checked publication only. The existing Helm v4.1.1 branch ran; the optional Helm 3.19.0 download branch did not. This supplement does not replace or re-date the 8 October canonical 33-lab/85-CHECK results, and does not claim execution of the separate native three-VM book route.
 

@@ -1,0 +1,159 @@
+{
+  "status": "pass",
+  "date": "2026-11-02",
+  "blocks": [
+    {
+      "block": 1,
+      "exit": 0,
+      "proof": "03-block01.png",
+      "commandSha256": "9d3f11d573e80e8e32af56f1e41cff7bbde1c9e658c49d18121110977bb6e869",
+      "proofSha256": "db1831f9b4aa137b611c74dcb981f89f7d5c2968210046a7a524a30f95f23289"
+    },
+    {
+      "block": 2,
+      "exit": 0,
+      "proof": "04-block02.png",
+      "commandSha256": "88b04583c9b1c30b2b2c582e48156a58cd7829f416049187623014907455d94e",
+      "proofSha256": "abd262f4383b608375f57336534c7796e10a6f9b4cb2026dc88c415c51c54617"
+    },
+    {
+      "block": 3,
+      "exit": 0,
+      "proof": "05-block03.png",
+      "commandSha256": "d2421443f50e7ae16da2ea51657ec1ee1a6d95f6a36f158ab7abf8b740fd3da2",
+      "proofSha256": "4c6e31d99497a5cf6902a318bc3c2ed766ce6f788d54527a095ccc8166935611"
+    },
+    {
+      "block": 4,
+      "exit": 0,
+      "proof": "06-block04.png",
+      "commandSha256": "49b2f34708241848a259f3926daff362aebcd40bedbe9c54760699355feaa1d2",
+      "proofSha256": "fd126a2ccfa329ff6e7c74be0a2b3c7daac8a53cff532ef154b21e56e4861564"
+    },
+    {
+      "block": 5,
+      "exit": 0,
+      "proof": "07-block05.png",
+      "commandSha256": "209aff8c0c298ee32aeb76ed0adc452ae877574e679c548ef146096d68f4b1e7",
+      "proofSha256": "51873f9d3c8f81a2e84684801f8b140c376d4f4e3617b1f6f8a8412fb8434496"
+    },
+    {
+      "block": 6,
+      "exit": 0,
+      "proof": "08-block06.png",
+      "commandSha256": "844c897d5dd47e07c62e2353adc13b2f60f1449df3b805aef4bdcbebad8bc43c",
+      "proofSha256": "73ada9c58cd6b9ec06583079c699120e7a95e16090d0a2478d885e51ec7e2dce"
+    },
+    {
+      "block": 7,
+      "exit": 0,
+      "proof": "09-block07.png",
+      "commandSha256": "dfb6adc569aabacabd94dfed177164fa98360a0e1c796576e71603f1486eddf8",
+      "proofSha256": "60e79d2fd895720c04a95029f82032089a5e763beff59aa235f2537e5d53b1a0"
+    },
+    {
+      "block": 8,
+      "exit": 0,
+      "proof": "10-block08.png",
+      "commandSha256": "62999ff74c9236717da38711ad0d14d267923f65af62d85c7a3589b937c82042",
+      "proofSha256": "3045bc43e10a413a8907648060f0cadcb16497cbe0ef3d38e26e6b338d3e9780"
+    },
+    {
+      "block": 9,
+      "exit": 0,
+      "proof": "11-block09.png",
+      "commandSha256": "e02a956a23224c6efadc5147599e482a444cda1c54b25358338b04703a48a038",
+      "proofSha256": "4e0a6794bea34ee5b9dad2bfe2027a5587ce7ce623ff445c39bd09f566e8dc65"
+    },
+    {
+      "block": 10,
+      "exit": 0,
+      "proof": "12-block10.png",
+      "commandSha256": "be1282a9a92c608ec46262a57db3385afc1b1e0aa4f38bfe3b5998183781e3b6",
+      "proofSha256": "2856c0d55b6f817b28c3f4798be6147e3fbdb102f4ef1ed90c1c971f095ae5bc"
+    },
+    {
+      "block": 11,
+      "exit": 0,
+      "proof": "13-block11.png",
+      "commandSha256": "9fc67d750a571c28986b794ed6086ebc22b88a7d650c357e5ad1f421394f61ab",
+      "proofSha256": "36c81df8404d936cc636da6be7c38349b090c166560ce44c9e91348b679a34cf"
+    },
+    {
+      "block": 12,
+      "exit": 0,
+      "proof": "14-block12.png",
+      "commandSha256": "5dd4e441fd2beb7e5abf72f6804a0c54b1543015803fd9c90d786dc02ad1f705",
+      "proofSha256": "cf3558e1d702dbfbdec5da10f93876aedc6eb90359f061b0d5c037c8ea2283c2"
+    },
+    {
+      "block": 13,
+      "exit": 0,
+      "proof": "15-block13.png",
+      "commandSha256": "d25185ca21126d824d1a9362f09fe45d82c806df74ea10548a3e6d6e74164378",
+      "proofSha256": "30407966a22e00bc2150da2437fcc31fae36429676f70dd8434e53b3aa847ca9"
+    },
+    {
+      "block": 14,
+      "exit": 0,
+      "proof": "16-block14.png",
+      "commandSha256": "7abd1a286450ff91d80c977c78d2c14fc372dc70879f2fa89e5670739dcf2854",
+      "proofSha256": "3a24a5644d278e06868fc56f9a4b7987df4e4662e70b7b594c92bc19ee0ac6e4"
+    },
+    {
+      "block": 15,
+      "exit": 0,
+      "proof": "17-block15.png",
+      "commandSha256": "debdf093c5b4c45a6056ba56ee1e0b7b37760aeeec714d767deafb0622c1af23",
+      "proofSha256": "f5f1d622101f25d042320e9adbf61a7c8cdbd1b5e1e7ed175281511a9bd53fba"
+    },
+    {
+      "block": 16,
+      "exit": 0,
+      "proof": "18-block16.png",
+      "commandSha256": "cf7a32982801b28bb071b496420934ffb46c2d6bd730be9675530bdc23ccd32c",
+      "proofSha256": "c7be3d804ec3d77a733d3dcace26b71ba9a05dc94be612229c96a955b0c51295"
+    }
+  ],
+  "manualSha256": "8fbda5a581de07fd443c30f5d581707df3f46d9996656b291a03d446af19a15c",
+  "allPublishedBlocksExact": true,
+  "initialDirectCheckExit": 1,
+  "initialBrowserCheckStayedOnTask": true,
+  "observedAllAssetsAggregate": "ad24c9a72c94a285e331d7d1d57e38117ca87cc244236fd8c329bcbdb93a7be2",
+  "sourceCommit": "01cf7fe07bfde1ca2020e71fd66fd2856ef2bbd8",
+  "browserTab": "323939277",
+  "backend": "ubuntu-4GB",
+  "observedCPUs": 1,
+  "observedMemory": "3.8GiB",
+  "url": "https://killercoda.com/saiyampathak/course/book-labs/01-kubeadm-bootstrap",
+  "all16BlocksPassed": true,
+  "browserStepsPassed": [
+    1
+  ],
+  "browserCompletionHeading": "Cluster created",
+  "setupReady": true,
+  "solutionInvoked": false,
+  "automaticDelivery": true,
+  "finalObservedAllAssetsAggregate": "ad24c9a72c94a285e331d7d1d57e38117ca87cc244236fd8c329bcbdb93a7be2",
+  "aggregateOrdering": [
+    "infra.sh",
+    "setup.sh",
+    "solution.sh",
+    "solution1.sh",
+    "verify.py",
+    "verify1.sh"
+  ],
+  "containerd": "2.2.1",
+  "kubernetes": "v1.35.9",
+  "cilium": "1.20.2",
+  "helm": "v3.19.0+g3d8990f",
+  "completionScreenshot": "20-browser-check-complete.png",
+  "completionScreenshotSha256": "ce97d002d2e3ff1cb7ad931eb25cfdb54ae323121dc6ae174d92896d55631123",
+  "hashSchema": "commandSha256 hashes the literal Bash block including its final newline; proofSha256 hashes the saved screenshot PNG bytes.",
+  "executionMethod": "Executed all 16 exact published task blocks in order through Chrome terminal. No solution helper invoked. Asset aggregate was observed before and after the replay; automatic setup performed prerequisite checks only.",
+  "cleanup": {
+    "exitScenarioSelected": true,
+    "terminalRemoved": true,
+    "returnedToCreatorPage": true
+  }
+}
