@@ -22,8 +22,8 @@ which rejected the peer certificate's identity before the request touched the ap
 <details><summary>✦ Both blocked? Neither blocked?</summary>
 
 - **Both blocked:** principals need mTLS. Are all pods really sidecar-injected?
-  `kubectl get pods -n web -o jsonpath='{.items[0].spec.containers[*].name}'`
-  should list `istio-proxy`
+  `kubectl get pods -n web -o jsonpath='{.items[0].spec.initContainers[*].name}'`
+  should list `istio-proxy` (Istio 1.30 injects it as a native sidecar)
 - **Neither blocked:** did the policy land in the **payments** namespace with the
   right `selector`? `istioctl analyze -n payments` finds typos
 - Policy changes take a few seconds to reach sidecars - retry once before debugging

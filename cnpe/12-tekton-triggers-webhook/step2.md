@@ -1,11 +1,13 @@
 # Fire the webhook
 
-Port-forward the listener Service and POST a fake Git push:
+Port-forward the listener Service and POST a fake Git push. The forward maps local
+port 8090 to the listener's port 8080, because some hosted lab terminals already use
+local port 8080:
 
 ```bash
-kubectl -n ci-otter port-forward svc/el-build-ship-el 8080:8080 >/dev/null 2>&1 &
+kubectl -n ci-otter port-forward svc/el-build-ship-el 8090:8080 >/dev/null 2>&1 &
 sleep 3
-curl -s -X POST http://127.0.0.1:8080 \
+curl -s -X POST http://127.0.0.1:8090 \
   -H 'Content-Type: application/json' \
   -d '{"after": "4f2c1ab"}' | python3 -m json.tool
 ```{{exec}}

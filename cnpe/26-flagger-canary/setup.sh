@@ -12,7 +12,10 @@ FLAGGER_CHART_VERSION=1.43.0
 ARCH=$(uname -m); [ "$ARCH" = "aarch64" ] && IARCH=arm64 || IARCH=amd64
 curl -sL "https://github.com/istio/istio/releases/download/${ISTIO_VERSION}/istio-${ISTIO_VERSION}-linux-${IARCH}.tar.gz" | tar xz -C /opt
 ln -sf "/opt/istio-${ISTIO_VERSION}/bin/istioctl" /usr/local/bin/istioctl
+# Istio 1.30 defaults to registry.istio.io/release, which the project retired on
+# 16 December 2026. Pull the same release from Docker Hub instead.
 istioctl install --set profile=minimal -y \
+  --set hub=docker.io/istio \
   --set values.pilot.resources.requests.cpu=100m \
   --set values.pilot.resources.requests.memory=512Mi \
   --set values.global.proxy.resources.requests.cpu=10m \

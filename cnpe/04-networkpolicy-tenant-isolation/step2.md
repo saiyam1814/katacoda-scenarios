@@ -2,8 +2,8 @@
 
 Create NetworkPolicy **`allow-api-from-edge`** in `tenant-red`:
 
-- Applies to Pods labelled **`app=api`**
-- **Ingress:** only from namespaces labelled **`purpose=edge`**, only **TCP 8080**
+- Applies to Pods labeled **`app=api`**
+- **Ingress:** only from namespaces labeled **`purpose=edge`**, only **TCP 8080**
 - **Egress:** allow **UDP and TCP 53** (DNS) so the api Pods can still resolve names
 
 Check the labels you will match on:

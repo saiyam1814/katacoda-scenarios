@@ -12,7 +12,7 @@ of it.
 - Denials happen at admission; the **audit** controller additionally scans existing
   objects (`status.totalViolations`)
 - `enforcementAction: warn|dryrun` are the soft modes - read the task, default is deny
-- Kyverno solves the same problem policy-as-YAML instead of Rego - next-next lab
+- Kyverno solves the same problem policy-as-YAML instead of Rego - next lab
 
 📖 This lab is **Chapter 22** of the *CNPE Scenarios and Solutions* book.
 

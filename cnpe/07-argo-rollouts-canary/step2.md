@@ -1,6 +1,6 @@
 # Release a new version and watch the weights
 
-During practice, In a second terminal tab, watch the live traffic split - the
+In a second terminal tab, watch the live traffic split - the
 `traffic-gen` Pod prints which nginx version served each request (it reads the
 version from the response body; the `Server:` *header* would just say `envoy`,
 because the sidecar rewrites it):

@@ -6,7 +6,7 @@ and test behavior.
 ## Key facts to remember
 
 - Argo Workflow `steps` = **list of lists**: outer = sequential, inner = parallel.
-  The double dash `- ` is not a typo
+  The double dash `- -` is not a typo
 - New step needs **two** edits: the step entry *and* the template it references
 - `argo submit -n <ns> --watch` shows the node tree live; `argo logs @latest -n <ns>`
   tails the newest run

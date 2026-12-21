@@ -1,5 +1,5 @@
 {
-  "title": "CNPE — Hands-on Exam Scenarios",
+  "title": "CNPE - Hands-on Exam Scenarios",
   "description": "28 hands-on scenarios: 27 chapter labs and the optional Flux alternative for Chapter 6.",
   "items": [
     { "path": "01-resourcequota-limitrange" },

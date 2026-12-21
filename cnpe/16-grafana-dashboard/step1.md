@@ -10,7 +10,7 @@ kubectl -n obs get svc prom -o yaml
 The Service is `prom`, its namespace is `obs`, and its port is 9090. With this
 cluster's `cluster.local` DNS domain, the full name is
 `prom.obs.svc.cluster.local`. The shorter `prom.obs.svc` also resolves inside
-this cluster.
+this cluster, and it is the form the task asks for.
 
 Use a direct Grafana link when supplied. Otherwise expose it for this lab:
 
@@ -27,7 +27,7 @@ Open Grafana: [click here to open port 3000]({{TRAFFIC_HOST1_3000}})
 
 1. Left menu → **Connections → Data sources → Add data source → Prometheus**
 2. **Name:** `PromLab`
-3. **Connection → Prometheus server URL:** `http://prom.obs.svc.cluster.local:9090`
+3. **Connection → Prometheus server URL:** `http://prom.obs.svc:9090`
 4. Leave auth off, toggle **Default** on
 5. **Save & test** → “Successfully queried the Prometheus API”
 

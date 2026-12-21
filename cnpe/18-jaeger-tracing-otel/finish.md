@@ -11,7 +11,7 @@ spans into Jaeger, filter by `error=true`, and read the `exception` event off th
 - Exceptions live as span **events** named `exception` with attributes
   `exception.message`, `exception.type`, `exception.stacktrace`
 - In Jaeger search, `error=true` finds spans whose status is ERROR
-- Exact-match files (`exception.json`) are graded byte-by-byte - copy, don't retype
+- Answer files (`exception.json`) must carry the exact message - copy, don't retype
 
 📖 This lab is **Chapter 18** of the *CNPE Scenarios and Solutions* book.
 

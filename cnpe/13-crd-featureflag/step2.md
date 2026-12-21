@@ -45,6 +45,6 @@ EOF
 
 Real platform CRDs also add: `additionalPrinterColumns` (nice `kubectl get` output),
 a `status` subresource, and CEL `x-kubernetes-validations` rules for cross-field logic.
-The book chapter shows all three.
+The book chapter names all three.
 
 </details>

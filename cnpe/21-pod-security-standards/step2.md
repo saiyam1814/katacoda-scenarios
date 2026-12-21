@@ -1,6 +1,6 @@
 # Find and label the offenders
 
-Warnings appear when Pods are **admitted**, so restart the fleet's Deployments and
+Warnings are returned when a workload is **created or updated**, so restart the fleet's Deployments and
 watch your terminal:
 
 ```bash
